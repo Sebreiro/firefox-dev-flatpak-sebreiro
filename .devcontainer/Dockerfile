@@ -2,10 +2,10 @@
 # All are pinned except CLAUDE_CODE_VERSION, which is "latest" on purpose: Claude Code is the one
 # tool that follows its newest release, and it updates itself after the build. The fingerprint of
 # the key that signs Claude Code's release manifests is a build arg too.
-
-# uv comes from a named stage, because COPY --from does not expand build args.
-ARG UV_VERSION
-FROM ghcr.io/astral-sh/uv:${UV_VERSION} AS uv
+#
+# This container builds, signs and serves the Firefox Developer Edition flatpak repo locally, the
+# same way the GitHub Actions workflow does. flatpak-builder runs its build steps in bubblewrap,
+# which needs the --privileged run arg in devcontainer.json.
 
 FROM debian:trixie-slim
 
@@ -17,9 +17,13 @@ ARG DEBIAN_FRONTEND=noninteractive
 # All apt work is one layer, so the package lists never reach the image.
 # The slim image's dpkg file "docker" excludes /usr/share/man. dpkg reads its config folder in name
 # order and ignores names with a dot, so "zz-man-pages" sorts after it and puts man pages back.
-# gnupg is the real package behind the gnupg2 name. The official Node binary needs libatomic.so.1,
-# which slim lacks. poppler-utils puts pdftotext on the PATH for the ATS checks. sqv checks Claude
-# Code's signed manifest; apt depends on it too, but the build names it. gh comes from the
+# gnupg is the real package behind the gnupg2 name; it signs the local test repo. The official Node
+# binary needs libatomic.so.1, which slim lacks. flatpak, flatpak-builder, ostree and appstream
+# build and inspect the flatpak repo; shellcheck backs actionlint's checks of workflow scripts; jq
+# and xz-utils are for scripts and archives. The python3-* and gir1.2-* packages, bubblewrap and
+# squashfs-tools are the runtime dependencies of flatpak-external-data-checker, copied from its
+# dependencies.apt.txt (its own image is Debian trixie too). sqv checks Claude Code's signed
+# manifest; apt depends on it too, but the build names it. gh comes from the
 # official GitHub CLI apt repository, see https://github.com/cli/cli/blob/trunk/docs/install_linux.md
 # dpkg still lists the man pages slim left out, so dpkg -S names the base packages that own them,
 # and their reinstall puts the pages back. The upgrade first brings every base package to the
@@ -37,8 +41,15 @@ RUN printf 'path-include /usr/share/man/man*\n' > /etc/dpkg/dpkg.cfg.d/zz-man-pa
   && echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" > /etc/apt/sources.list.d/github-cli.list \
   && apt-get update \
   && apt-get install -y --no-install-recommends \
-       wget git openssh-client less procps sudo fzf zsh man-db unzip gnupg nano poppler-utils gh libatomic1 \
+       wget git openssh-client less procps sudo fzf zsh man-db unzip gnupg nano gh libatomic1 \
        sqv \
+       flatpak flatpak-builder ostree appstream shellcheck jq xz-utils \
+       bubblewrap squashfs-tools \
+       gir1.2-flatpak-1.0 gir1.2-glib-2.0 gir1.2-json-1.0 \
+       python3 python3-aiodns python3-aiohttp python3-apt python3-brotli python3-cairo \
+       python3-chardet python3-editorconfig python3-gi python3-github python3-jsonschema \
+       python3-lxml python3-magic python3-packaging python3-pyelftools python3-ruamel.yaml \
+       python3-semver python3-toml \
   && apt-get install -y --reinstall --no-install-recommends $MAN_PKGS \
   && MISSING="$(dpkg -L $MAN_PKGS | grep '^/usr/share/man/man[^/]*/.' | while read -r f; do [ -e "$f" ] || [ -L "$f" ] || echo "$f"; done)" \
   && { [ -z "$MISSING" ] || { printf 'man pages missing after the reinstall:\n%s\n' "$MISSING" >&2; exit 1; }; } \
@@ -95,8 +106,45 @@ RUN : "${GIT_DELTA_VERSION:?GIT_DELTA_VERSION build arg is required (set it in d
   && dpkg -i "$DEB" \
   && rm "$DEB"
 
+# Install actionlint, the linter for the GitHub Actions workflow. The tarball is checked against
+# the SHA-256 pinned for this architecture, then only the binary is extracted to /usr/local/bin.
+ARG ACTIONLINT_VERSION
+ARG ACTIONLINT_SHA256_AMD64
+ARG ACTIONLINT_SHA256_ARM64
+RUN : "${ACTIONLINT_VERSION:?ACTIONLINT_VERSION build arg is required (set it in devcontainer.json)}" \
+  && ARCH=$(dpkg --print-architecture) \
+  && case "$ARCH" in \
+       amd64) SHA="${ACTIONLINT_SHA256_AMD64:?ACTIONLINT_SHA256_AMD64 build arg is required (set it in devcontainer.json)}" ;; \
+       arm64) SHA="${ACTIONLINT_SHA256_ARM64:?ACTIONLINT_SHA256_ARM64 build arg is required (set it in devcontainer.json)}" ;; \
+       *) echo "unsupported architecture for actionlint: $ARCH" >&2; exit 1 ;; \
+     esac \
+  && TGZ="/tmp/actionlint_${ACTIONLINT_VERSION}_linux_${ARCH}.tar.gz" \
+  && wget -q --no-hsts -O "$TGZ" "https://github.com/rhysd/actionlint/releases/download/v${ACTIONLINT_VERSION}/actionlint_${ACTIONLINT_VERSION}_linux_${ARCH}.tar.gz" \
+  && { echo "${SHA}  ${TGZ}" | sha256sum -c - \
+       || { echo "actionlint ${ACTIONLINT_VERSION} ${ARCH}: SHA-256 mismatch, check the pin in devcontainer.json" >&2; exit 1; }; } \
+  && tar -xzf "$TGZ" -C /usr/local/bin --no-same-owner actionlint \
+  && rm "$TGZ" \
+  && actionlint -version
+
+# Install flatpak-external-data-checker, the tool that finds the newest Firefox Developer Edition
+# release and rewrites the manifest's URLs and SHA-256s. It has no releases, so it is cloned at a
+# pinned commit; git checks every object against that commit's hash. Its Python dependencies come
+# from apt above. The launcher resolves its own symlink, so a link in /usr/local/bin works.
+ARG FEDC_COMMIT
+RUN : "${FEDC_COMMIT:?FEDC_COMMIT build arg is required (set it in devcontainer.json)}" \
+  && git init -q /opt/flatpak-external-data-checker \
+  && cd /opt/flatpak-external-data-checker \
+  && git fetch -q --depth 1 https://github.com/flathub-infra/flatpak-external-data-checker.git "$FEDC_COMMIT" \
+  && git -c advice.detachedHead=false checkout -q FETCH_HEAD \
+  && { [ "$(git rev-parse HEAD)" = "$FEDC_COMMIT" ] \
+       || { echo "flatpak-external-data-checker: HEAD is not $FEDC_COMMIT" >&2; exit 1; }; } \
+  && rm -rf .git \
+  && python3 -m compileall -q src \
+  && ln -s /opt/flatpak-external-data-checker/flatpak-external-data-checker /usr/local/bin/flatpak-external-data-checker \
+  && flatpak-external-data-checker --help > /dev/null
+
 # Everything below runs as vscode, so its files are vscode's without a re-own.
-# Claude Code's launcher and uv's Python links live in ~/.local/bin. Node's own prefix /usr/local
+# Claude Code's launcher lives in ~/.local/bin. Node's own prefix /usr/local
 # is root's, so npm's global prefix is ~/.local too: `npm install -g`, which GSD's hints suggest,
 # then works without sudo and puts its commands on the PATH.
 USER vscode
@@ -126,6 +174,11 @@ RUN : "${ZSH_IN_DOCKER_VERSION:?ZSH_IN_DOCKER_VERSION build arg is required (set
   && printf '%s\n' 'export HISTFILE=/commandhistory/.bash_history' \
        'PROMPT_COMMAND="history -a${PROMPT_COMMAND:+; $PROMPT_COMMAND}"' >> "$HOME/.bashrc" \
   && rm /tmp/zsh-in-docker.sh
+
+# The flatpak volume (see devcontainer.json) mounts on ~/.local/share/flatpak. The folder exists in
+# the image, owned by vscode, so a new volume takes that owner. It keeps the Flathub runtime, SDK
+# and BaseApp (several GB) across rebuilds; postCreateCommand adds the Flathub remote to it.
+RUN mkdir -p "$HOME/.local/share/flatpak"
 
 # Install Claude Code as its native binary. It is the last step, so a cached layer only delays an
 # update that Claude Code makes on its own. sqv, from the apt step, checks the release manifest's
