@@ -1,0 +1,674 @@
+[
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.sk.langpack.xpi",
+    "sha512": "146ce3fdb5c973b4c9e6348d8a9e64cd63710ffe5540f95f0a87bd2d17961f630e63ce16c69bf1638c480660b60e0528ee5adf0695e470ef7c9ff5f745abce84",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.oc.langpack.xpi",
+    "sha512": "50800b47ea1a34d78836b9517a418d7a88c3ce44baf0b6b2319bd03853b4c710c9bb41c57c8db56fbfe8b4f6a5615d15344cc11078bed912b313b4791033bdc4",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ca-valencia.langpack.xpi",
+    "sha512": "57a4a41d3e60e239463c8e3d952a37a41db30b4b02dfcccf44127fbafefd12b91e84f0f274d2c83266b0662e479cac25847a8b1003721a5cc1b64831388feda6",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.bo.langpack.xpi",
+    "sha512": "b88f2be2213ff6a90dfd2b962872451b82a00a985c7c4bef35e134caa036e1cc51d7f94cdc2e5209ca825ff225bb0da8d38fa76cdf074d8758a895a28a7d3da0",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.sv-SE.langpack.xpi",
+    "sha512": "80fc0022659cc5845a813d8cc0c1cf5c81ce011ab06cebe1108b776325765474248450c70f0bf10164171f256a62f262dfdcaa3647a71d3f40cbdaf1bcad8af3",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ta.langpack.xpi",
+    "sha512": "9b4ba1efbfd03659ba1a2ceb7ec8e66f01384afbe60eeece430ce6b8665213ded3d6f9540b7f2dff2679a1c8ee04c8556919f494b54505e05b35d67f9b69282b",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.da.langpack.xpi",
+    "sha512": "d4c14325818743317775a84b4424452dc9925fcc2de9e4cd737f32a6e7e14843a2d21ba3fb2ff32f6a683529dabf208c9c416659435d107af44ed562e1ec375c",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.trs.langpack.xpi",
+    "sha512": "d2d581ce547e61a0264a9b81e5f6b3e64b0a9ab716e454e6a04f79d0942d543762c6b11b666c7477a97c3a3de13562e757fd641f56219c0abb39912dcee52e93",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.skr.langpack.xpi",
+    "sha512": "54ee84af6914f7467826eebbdbd4e1f741fee2dc8b3ea2ab56c1ef612375037a9a4b4a557682f02336e42d70458990fbd1185ce6e7499e3638a4fc838640b605",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.mk.langpack.xpi",
+    "sha512": "3865acd4c7e6a650e05a445824607d1f2b7bdb27b0bd53799c20c52e83dd402c85e76f44d3e0a300937ffcbebf2b572e7b84baa3819e406ae1e0a2361bdbf8a8",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.el.langpack.xpi",
+    "sha512": "5727bc2f72264aa3c03c97b8d460dbdeb4cd9512b15e5c8bc444bbc1341af173c3394ea6e2e6b5b520eeefbf75b37d5ff0de8100c9124d86c3305f310b736cb9",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.fa.langpack.xpi",
+    "sha512": "c910cb02b002b26b65057d65961394c655726ae4cdb75bf1ba2b844f7ae47b91f609361942db6967cea6495680d91831e932ff908b5eb4f4e1d242340ea260d2",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.kn.langpack.xpi",
+    "sha512": "9baddd842519d8301beb75666f316c331e2b74fa0154ae8c53ba77abe64517c2221ec2b790d0b5a303c59daffceeedfa07d82b861369d6e503a3c1e2ecc53a40",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.lo.langpack.xpi",
+    "sha512": "c679d54ff8d3ecf4f5ef447756635a1def66bb5fb7a55b0cee5e58d3ec3137a8c8d772711d8797c4683f559a1417a702a6f6ab64232275b040b015bb2370ab22",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ur.langpack.xpi",
+    "sha512": "e89b65ebbe708c7ae9bb0d7d5582005891745d97bde1eb0a1effd6d632d5a97542d1b1035f0fdd0b81768e34c88027b674a651ca49c6c5fc0da461ae2d500397",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.en-GB.langpack.xpi",
+    "sha512": "2782d50e7b75f6629184a7e9eab8c2bf0f93d2f8578ac4e74d2abcdafd5b6a19828582fff6cfc9f46d4ae9609d2f68252900ca39eb504b486277114caf5f1926",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.fr.langpack.xpi",
+    "sha512": "c293f8cd68f37f949e85bed3113de43702e5ea1849d002dd887dbb447550d40dd71b1c38f98a02a508435b641201d0a2ed850f2fc169d6eae509dfad93b6bf0b",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.pt-PT.langpack.xpi",
+    "sha512": "4a19847f27cc83a2db07cac90b378a9e73feaad62a8aeab7e3126227d33d059b56f97612bf7eaf166f327de16a2553725810fa6cdf3278c44a6a55c425734caa",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.af.langpack.xpi",
+    "sha512": "2ab6bdc62821617a4a71737a0398a412cb893a51af610c5a7876f0d87815c9715f9e3e78d2107689869cf11e42941ded24d3739b723708f58d2e3766289dc8b3",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.cs.langpack.xpi",
+    "sha512": "1e88a47e606f247390ba300d15524d6fa029919f70a3197ca687bd1aead133e857a04b227751943d811622ae4c4a99b8fba46dd14d8410ac463bfa0244b2074c",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.nl.langpack.xpi",
+    "sha512": "5059e7343247c34ba583b75463e3ea84e37b084b7c80e0b6c2836371354c94a1452a975ca35543b5e4dceb756f8ac1f0d922a4705059d47efa6fb9217cca3a51",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.fy-NL.langpack.xpi",
+    "sha512": "d41cb3e999c8a109849f4d4852e982abf0fcc1a92b8628f24d77f5f45170a8245ed7a6efb998e74784f5a89d7e1317f33775f6abb219b0216be8ed848e690726",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.sco.langpack.xpi",
+    "sha512": "496941df89f1a21f590dd907fbc7b6f674b503324ba3361b7f4769d59f3cb2deed20f8cff798394de4fd0bcb03a84b6efebbc6e140678f027e48d5f8667fd9e5",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.cak.langpack.xpi",
+    "sha512": "6bedf00e418574b8ebb633c0f9a869c3398c0a7ace4c4e9a7420c6177687b9fe915ddaae0ae4ab1144e9542af8c2ec036b0a1c9750949a02b41b420c88a5648b",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.it.langpack.xpi",
+    "sha512": "3cfc110cf2c56135d0552218673b0fea060ac18f2e7dd93f15a9212fc8ef24fa266cd13274e9a6281d3e4d6c016b59644bb87058479bd1c2f1c2b2c7f5cbbd64",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ro.langpack.xpi",
+    "sha512": "647c983bc1f255a7438a1a17e7546ca34e41ecd1574219337f57382716e00e3026f1edbc48c2f4131420a52d4db268c73c15fbdda30f821db375428fcb898f95",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.sc.langpack.xpi",
+    "sha512": "249cd86b65507e63b42dd74bcb96f09721a9b6f7caeb29f59c7282bae02751a82c0b00d12bc6702e7abc45950c57066bc68f939279bfcc73463a7906d5cac566",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.en-CA.langpack.xpi",
+    "sha512": "dfadc1a1337d99b59cfcb04bcaf3015465387127f4b483642279fb94cfff3229b1db41a3b7494d6806ece95a8de99b2ee399dd8f7fe648d46954331c5d089a02",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.gd.langpack.xpi",
+    "sha512": "fe00c7ab7c022b67940ebe58ad21138b110e148ded9ca50c01df88890b76d65f7cacf6a42704f80962b8de9a33b89749731af9961d7173d04ffed8eca899a272",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.gl.langpack.xpi",
+    "sha512": "f7668d4ab474824b703b8b10076d643c70a7d23b206161a68903cb5d825067a62db3d79618ec7946e644e107f9d35456fe2c2a9bebf8d1ab18fbf3565e0540b1",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.he.langpack.xpi",
+    "sha512": "80c4ad2c6f38072bae66f9892a8569784d91cbdff33cee9ad6b807d2905fd37e411cbb1a6d2b77f2bfcc61c5372c4ffd375d3229c9581ac2b5eb0eff7d7cc949",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ia.langpack.xpi",
+    "sha512": "6e406ba808a1f5850a71986141146097e840175dac4bdf51dba3b3dafb19eb0d06385d8a786dd62bb9c82dac56b201d534cf8bcb376fb0d671165201fa1e262a",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ach.langpack.xpi",
+    "sha512": "82bd1e4cec164adfa0ae58c1679c9653eb2b720bbf7bb3b67a85c5ad286078f18994dc504c953a01ceac433b51c459bc0173b53fb6c523d005b7784e6e18aae3",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.pl.langpack.xpi",
+    "sha512": "09f10cb0129f084fdc01275f66ffe1bee1982b8160143f0cf60d9ca5e61b919b7bfd1ab3c512841b8ec93ac4f65e9f65523b4ce1ac7e9bd9ddaa2081a3b3e083",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.szl.langpack.xpi",
+    "sha512": "69c78d60e767572dec7cdc4849406163a26ba8b6a796d0745fb33305cb2b7d8ec80cd6a2ff0ebaf6ac634fb91cc4bbbafc72a19dbf569f28fd4f55d657385f39",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.hr.langpack.xpi",
+    "sha512": "9116a35dda5c86c93c168cd49e2a146526f3e2d97943ede77db21835323dcc39b00cabb208f8a9037ce6816c1c92d359ac268402840b3966a8c30855b82dbdc2",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.et.langpack.xpi",
+    "sha512": "cc376f258a0135e1e4de8bad9132eb6cc88d0a58855685b0c32a279470813e5970879d0ff17cf0b3d71cea7fc499b1827bd4ba6cdf6eefc971fc562db7699585",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.sr.langpack.xpi",
+    "sha512": "b11225f6f110c6ef0bf341617c8ee6711f7c8b2a85ed48228dd84304b21abb5bb8de6508d92023f013a349d0a175e23bea194a9ec5a682ad4372e9b6af448445",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ml.langpack.xpi",
+    "sha512": "17a896e179c1b968059a3e9c909d7767fa40c54100964b8ba93fed793beb97bc02e9a003b8543c73d5b885f23658b5b0f742f9bdf8ee6e871d763ccd54cf0d44",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.fur.langpack.xpi",
+    "sha512": "eaab266e570e6706d28b5709f7b68c14b9195429f65b20601b8799e22d283dcad58a7bd5a998081dc200a5a525af06bd52e265d4b4af9a7642cf34795fd7f556",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.hsb.langpack.xpi",
+    "sha512": "fad26c699d5a424b27bedd5805b3118056a61d8fef3ca92a2c4f1b056636185394a21f3d88c1728d6430ce95043ff2bdeda5b10279121387537a1924c11a3cc5",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.hye.langpack.xpi",
+    "sha512": "b5e29d3ec1f92d08965883000ff8213cd34b712c45d1a8e8516a27c5eb959866dba9c32475590a07bae877049a7bb1197af84d9d369f597abd593224d4cea03c",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.bn.langpack.xpi",
+    "sha512": "0a8fb9245c45ad3c9dc2e7e1d2d2ec11ff98a0e8ab34c2ff70aa1cd409286c70e504e00c4b5d52da049ef7a6cf361af961e2405a125c31e69b6b8bad71fe7a09",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ja.langpack.xpi",
+    "sha512": "c6cee9da7a1e3295b0545ccc7a3acc5af707e032e8d0b0b95f9d9a47ab4824bf6611042f88602a16dcbbe80ec17ad2c6da300299c342229238d5cbb7424d35b6",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ast.langpack.xpi",
+    "sha512": "558c81e5ea778c842ba55b178da2e426851dc1b958b086af23ed34ce897f7cc7f8101a786227e09cebe8a9c3eee78d90aa88e0d54b8a2b87bac83f50f263078e",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.te.langpack.xpi",
+    "sha512": "7e4f5f9ee9c3582a0785623e0468baa18902061059a3c59d9b9314317e27195f6d923a7638cf609cb7ced8903466d5d098aefe7caa490f05fe9d5a448267a9b1",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.az.langpack.xpi",
+    "sha512": "f18aeb120594db0c147c8cc54e6c38686f8c59cb6e46192cdfeb27cdce295fc9a9831db2a5a884880ebec9e44a20574b41e32a15452c1fa58229011a989c1909",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.es-CL.langpack.xpi",
+    "sha512": "fe9f9bc3e07165a3857cb6f6236ae274d44f1cc9e4d6937e400b25aadd125233ad3bd4593eb6e24585c189cf4f555976847ee9edc6cd3b9a95b228162611f239",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.vi.langpack.xpi",
+    "sha512": "4c09ecd9bbc597dd9f9a3c44da80da50dabdf17ba0ea9ac120596eee920d34f98db7ff7957d21efe0899d887670d9c1a48ec6791fc8474d8bbbce10be9e9a5a7",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.tg.langpack.xpi",
+    "sha512": "4b6b2d2826d376c4b54e8ff10951008c83fb464e051c6264158c58dfe22229bea0d934e918b98343e510c7144b5e60fca619566ebacbafa928a83f9a877ebb8a",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ru.langpack.xpi",
+    "sha512": "35801cfcc062f167f8677f229750b686033349936ae3e977640f72781249480a48ce08a01bd22d6a8359f39fc1e32d6baa6f1a0f87d904e18e78775da6e0766e",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.eu.langpack.xpi",
+    "sha512": "2d0c4d4b7102072bc7a46ffe3de2a6124b000d10ced43d09913c548d65dcc4f39eb1e2a6ee7c5e6be11594680011d929c1c66f1059f75a06b4bfc6f31fb2191e",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.sq.langpack.xpi",
+    "sha512": "3798b9214263b03fb5abdb375318cea5d20b4ee34684c46c6417a16ad293923fd3b237261462feacb4d721f4abbf5496a41c99eb6a830680a503b7a839dacbcc",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.kab.langpack.xpi",
+    "sha512": "d69cc90fe1a978118d1af02517cfb2d504a6ea8428cf2d5897c4b46438d52e7586060a20e45f3088575dff4fbea9bf9d488e763f445b318bd3d2f656ab3b8fac",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.wo.langpack.xpi",
+    "sha512": "34f6c7ad85c916dbdd1e1ccb57ac80bd2c80ed7bd55f9c5aec7618d7cfade1545cea5fed02801f2b2fefe4ecaa37d45f10e034b6832c5e9bbcff2e6351536bf0",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.uz.langpack.xpi",
+    "sha512": "3257426c19da5b58685ff5223e39eeb3ddf2f845b6880235826de0be2459aa86bfc5f67bf19f53d507d0b27b532f61330578a57960898ea88919164c78563f19",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.tl.langpack.xpi",
+    "sha512": "cbf951bdce12ded3d0b94c042f18cb8a49931be243433d058ba2613970d8fde6c4d5497689e4bb320aeed766d5aedb2d381ce4f2195446f0ce70437aefd3306a",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.es-ES.langpack.xpi",
+    "sha512": "b15c6afb842cb04b5ad5c4bef799ce7f52beaf85508c1b9c654116efb16e8136e38bb9f099bd1090e121c74b1edce46ba37ec4dc152d7d0dd5c2b946236e874e",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.pt-BR.langpack.xpi",
+    "sha512": "1f9d36c788d66b78df660a3f1bdadf814e386ae04f1a0bc81b1ebc4379b35fd4555a68eda9538fc523ac077ba60efacfddf4351b71356f574d9b0c5d2ebc8f5c",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.pa-IN.langpack.xpi",
+    "sha512": "7c62a8d0c101d4c6fafb49e8921e0b1de7f14f124dfb4597d77f5aae3ee841405f466058dbe9ad9c68c7a69b98ae5dad9912dab82b7992bd36cbfaa3d65f31f0",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.is.langpack.xpi",
+    "sha512": "530ce24ac4d4f5e5e0c62e9798815c10054fb4bf632ad4896bd6a3c2b8cefc2cf90edbe0e0d227fdcf0b6fe160897a84beea63cdcf37a6dc88d33cb55f17fa86",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ne-NP.langpack.xpi",
+    "sha512": "18519e8b0d85a59e2f4dfe56ad2c37c4fb05075d731054ee9d6ef73d930c690ad32772d4fd32cc06a0e00a93f74b43731d1145719bf986ff79dfc08835a3dc9c",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.be.langpack.xpi",
+    "sha512": "f8a720d03c1c7d98552a1cce5721cac56d2d3585df6e899340899aedb63742100aba94b2bc11acbcd8751700a3c3003182b652baa9914b90caa52b4733881acd",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.lv.langpack.xpi",
+    "sha512": "ccc9d693bee6eaaa52772a430c9d33a2db774b8bcdf7cc388d10f827047de69375a74f45d546c386f17e5a778e917196483be3eabf935efecb3d766d36a5ff90",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.sl.langpack.xpi",
+    "sha512": "33e6b8029264c42cbe67b2c8f2868402bd7d20a6e78614257d88b18fb85e3ae8e75f869d43fda2baa033f0e9122de411b87d9fb125cd6149606142d5d6c87544",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.kk.langpack.xpi",
+    "sha512": "cf4882a0ec97142a0e18e0f554519b81f609787eed8c77d9655c6f1ba7a07ea28c3164303e622ce33a735b0354accd2ed2bbd3c2c522ae333d8453b69cfba681",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ko.langpack.xpi",
+    "sha512": "3ff351d4e6a6486276679659e7501d3744f14bbf56f88c7bba7792a3ff1900f3c9fd4ac3b2ac88947a63650145642bcf0a60d807f4efa3853e95bcd929ed527e",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.th.langpack.xpi",
+    "sha512": "132cccadd8c960eeb9d647f82aacdcd8eab5270ee94fbef3a68a2a1f37f493816a94b418fc26bab9848263f848d5f2dc03cc67a67ea9c0dc70ad624377359f95",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ff.langpack.xpi",
+    "sha512": "d66e998c1953d04bd0d708492ed4d2f1b4829493895776d78d77a267e55435ce2ef469a74af65ce88cebc4dff9ffd0af48545a2bf22e713ee93469945836ede5",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.dsb.langpack.xpi",
+    "sha512": "596dad3bdf9a618463f1b33b7a162c83d742f7463ffd0633226833ca69b01c9e302bdc251398f0a94b636e0fcd1a5cf014335c2fbb4cf94f1e6e01e06d7c47f2",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.bg.langpack.xpi",
+    "sha512": "8e3859311d61f9894c7033a2ed3a95ab9d0197b4b31238320a7317aad93f2489018a5f41ad388891b23e8c67cca5859a85e4602003f651f0ef0bcace96173da1",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.hu.langpack.xpi",
+    "sha512": "878595afee144b09bcb3207c7b1e79755ca36379cfe8e73e109073379b25be44a43b8550fcade4cde655d8fab3395d25d2d1702f7c52326f83eb742cf6b6a02b",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.es-MX.langpack.xpi",
+    "sha512": "4aca03cfc8a3d9c05b78d524ae84cc123285fdf71230f7fea8a26f0c9b94f2139a75c4536081cbc8044cd39cc683a252891c1474eea055144f0526df4f594ee3",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ka.langpack.xpi",
+    "sha512": "e4fa3c6a23f6d9228977679775dcebf75db59434231049ab56e6e5f3a947da1ddac4a4da7bda8fa7d2d25eaa6ace0d1f9235f314c5bb42fa284d96bcd7abaa13",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ca.langpack.xpi",
+    "sha512": "4dee35ea05eff470e8e5bd726b2af665f4342e1314eccccc95ccf188bcb3498b8dc70fcab773d18dc175054234db1cd71495b93d425010b9594ab139d60d3380",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.lt.langpack.xpi",
+    "sha512": "c57ee49bdf4af8949436105c8063395ae94e70693deeecc14844cdb2ceb4dbe82d8b06843873ac0ac2555ddbd39a599623b33c5b392726300da9d78f87dc87f3",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.mr.langpack.xpi",
+    "sha512": "d5db912f20761ac51e2cb03c04c6c1f48c928369208804fea3a8f262cc80f8a7da919d00da47113998c99d3422bed035fdf21b4b446b564ca6b5703364dc2c67",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.zh-CN.langpack.xpi",
+    "sha512": "854f6840c3c67fbedeae0d5b8975bc68a04a5bfd4cb9362b20bdfeb07023d696289c46bbc90350dbf6880a52dfa2505f08267fa243a06242d737211c6dde847b",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ms.langpack.xpi",
+    "sha512": "c074b74dacce420ce347678210a05f3c1c7220bba29f546d1707d8ce66568f90b010bd62d75f10b2b3af95cee8f621eb7759fbd905ad415761297a52c085a791",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.zh-TW.langpack.xpi",
+    "sha512": "87f8331e9ae39a34e65a9f19272a05e0b296198c1f36b70368ea5c38fa21050e6a923982ea837ec4c4351a6899356349a92a584a4a2f30811dbaaf324552fe8b",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.es-AR.langpack.xpi",
+    "sha512": "20e230e7b3b5f9828803f8140199d31381c6198b8585321fa2480be6260817f9a55642149c03a2a170b5d26937266baa6dea4202480b1868e0ec2ac60824553b",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.eo.langpack.xpi",
+    "sha512": "dab54c7c37e4b406123b7e086d9ef83bfa687b7c2b55565b83e0b2bd387605a0b7f46504dd77e3a45cb859ed67a5cfd3dfae0377317039b22b01c085a1ec2a79",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.de.langpack.xpi",
+    "sha512": "1d68e78da0c6c3315768a0f20d65ff93a516baca4617c31271f1d94cde10f9cdbb6c836d5f2a0f7a81b354b7ab014e477c10fcdff31cda47437c7829d8063755",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.si.langpack.xpi",
+    "sha512": "d1b4341f7e61f002de77a5cdd635f4d22d4b36a52ef6b006fa00b57f706b8fc205c00ef02540328fcc526cbf295288e4a2925a15756e8f58f2c4ec921e23774b",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ar.langpack.xpi",
+    "sha512": "f6289b4b67f988ec106f3efda24ddec8f1f54b61001d32486857403387259d1fbf807d3de6d9c5c13e335e72e98cf671d5a1a63eef66d9c8606d63ac1ed04c15",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.id.langpack.xpi",
+    "sha512": "d3703bd077fc9a43a75b96cb741a56a0ec26e14f532aea290791e9ab6f55cbe035338a26a5e9e04fd599b14cb00d0f5fe4e005e0c17f5402c32f1dbee5f6a431",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.sat.langpack.xpi",
+    "sha512": "2ec4b0bf7a58b6f318b9bf83fbd2f99874a2eb716617dc413ba14b9bf5837c7284b6dd8dc83f369c8c84e7bd04863d1fcfadb86cd1c2958c7ec425d1309d69d5",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.gu-IN.langpack.xpi",
+    "sha512": "855e89e78850f6202072cfb41ea10fddbb2a11f936f92afa6e13305ff16b006f6529dede001627bee4e408abf913ad61cbf029e5a5a167875170c5c09f973a28",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.lij.langpack.xpi",
+    "sha512": "aefd83c5e9130f1b09439fa8af494d040780ba6142bb29526560b636582f9124a3261601bbedf726f10a48d8d1de8ec69f163478c090d2d629e7cec4f87ed0b3",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.uk.langpack.xpi",
+    "sha512": "b2955bb61312f0a59fad081de93f3c2e688557841d17a3b750c05ae3048606f05a7abaaf6c56c64e20b8eb4b310cb355ea77b94b9c2fd491cc738f1f00b36b52",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.brx.langpack.xpi",
+    "sha512": "3aac071a64387af89915ae73820e533bac17f5f1f16c32db11bd066009ccb47127265d69797c83ddc4d85c4f5c3882060d00b7ecfde08199a03699949760b8b6",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.km.langpack.xpi",
+    "sha512": "5e15a4136b82b19714b5c914596a3b327be4b1d81373503dcc6906bf200d99873c91dedbb253ceef8dba9fba205a92c5ae3f964116f5b2cb1d72a1109508e487",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.br.langpack.xpi",
+    "sha512": "a58c6abf8854f5859c40592b2f415b444778fb2094d570626b9522cfbffe180d6ef612c7e128f302847354da3d816c496c184141ba8798934fbb382db2932ac8",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.xh.langpack.xpi",
+    "sha512": "8c54e68ce125be211360447842546c6f901dd4969eb115392a993b32ef3d37d77b39da1e269ac5cb7e6b586c35d0d7bc4b006b71de1bee02969584f1bcd40c11",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.meh.langpack.xpi",
+    "sha512": "42d2f3a55fe4307012fcd12a0ee1593f6596ba7150fce3c59493ca9655bf78267e27ace60e7e6190eb7c1611af1f27c2379d50ef3f12e3d4091264b96b0dd9ae",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.an.langpack.xpi",
+    "sha512": "f6c5fa9e73e73157ea5756d373ad4419c93f75142bf75bd3a462266f82cdadae0b15e9c1a190c6412f2c5b84a8ef884ec9b2fef13d24b062b67557dcb01fe43f",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.my.langpack.xpi",
+    "sha512": "1d0d576d10d6eebf04d44db222d9b37199edcd20a76cefa3b0287bdfcea71e78778eabea1db5871c562ed7bc73d9ccdaa2344e48d26c36fc93094a047eb6d1a4",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.hi-IN.langpack.xpi",
+    "sha512": "c380f6d2485b8ea0ff1c6052154d2e56bd6eb8aa302d49252268461c1f357bc2555ec1c52d3248a5238fe3b18e4f52076b50bf94f52cf50ccd0c3f68dfd7625b",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ltg.langpack.xpi",
+    "sha512": "d6f62f555feafa8f21ff184b45c400f96ff56eb497130b12c0b6a555f0d691385c02fddf646be40539ea245fbf481c68be66d47e9bd9b79841c707c5b6c44214",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.nb-NO.langpack.xpi",
+    "sha512": "215917509a7e04a188cd90311a4c0b49ff4c6855f080cb34d308a8d9340a396f8c823d2f25f6322c18194c8dec7412162eea09e7618b09095cbb1c455b315562",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.gn.langpack.xpi",
+    "sha512": "7e1fc1bb93ce2633d0d4606e15e4ddc44ae1a2c2c4c9a69264466b47073fb62d3d28c0b3cb76d2b9a7cea9621fc18a76d8673a056c5dbb8e1866a2595b0132a8",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.fi.langpack.xpi",
+    "sha512": "e2904533e24712e6d4f1adb4a228dd8b62366a7db2618a95b395dfb1681d29c1d05340e9278f900d8f7d7bcfc40544832903e9f8a18b774fc00da3fe649b2e4a",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.nn-NO.langpack.xpi",
+    "sha512": "7fa7400497febc92ac1ecd367a545f44d430afb8a462e516d271533d1dd4cb1082985a225eb7495251ed21a56b8f15c484cd27e5f692ad3b2acf2fca78a1f9c6",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ga-IE.langpack.xpi",
+    "sha512": "83ae9156bdd228c3f2acd252838bcf1a432ba58a3dfa9d238734674f01c918c4d6ce35d365a34fe80f3a07516e3c6f3cefccae8fcb854ad47f5097a803068e1a",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.cy.langpack.xpi",
+    "sha512": "b2430ee91107f1039cab6046587a90ebed7b77699a3027d099febb120bde78cefc821fab99ff3fdc042da0086319e9928552400e7aadf3c336161d58db3ea7ad",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.bs.langpack.xpi",
+    "sha512": "49578af5e8d7288549271a302215ab0a2cb76379ce920a689477d19dc8007d1c4aeca001a2b23b88542160c6437ff5e0d7cbec888bfc1e4041c92c3fabe0782f",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.tr.langpack.xpi",
+    "sha512": "bae61d741683a177fb0c4d77e234ff2de7593c4fdf5d16477dcd9d643a0d10879d7ee66cb5f1af3b7856e32489b5c14607a01ff98a3eb8efb07af0aeae7d12c9",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.ckb.langpack.xpi",
+    "sha512": "f116f841e7f31281af79f7f4c7bee90c8889626b7c7dfb6d5d3d04a21bd1aebfd9f338954bcfd46a8886cdf23eef2b64db60af81f91b4e6b293e61256968b88c",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.rm.langpack.xpi",
+    "sha512": "1a5886b2ff3d41b0fd0c9117d73cdf4725786a2009155e9075012797c9e48a6671ffcc63f8016593031d1385f8cfaaee027cfa6c60cf8e1ae36509ddf5cc4f76",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.son.langpack.xpi",
+    "sha512": "600dc422917d695ea1bcc43b899f426b94890b5b17997d6a6449d9c6580a1ca0833ca93d3411551473bf4873b3783296b37b251aa7edda855a5882b7ced25bba",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.hy-AM.langpack.xpi",
+    "sha512": "b39b6ca339c17478de893cfdef8ba24bf4e63fa35dd7237b6f14dcd68bcfb3393225ddcb1c1615d34b45d610905cd711d64b3b6ca5023c5a1e429bc3e6a5237c",
+    "dest": "langpacks"
+  },
+  {
+    "type": "file",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2025/10/2025-10-31-20-51-28-mozilla-central-l10n/linux-x86_64/xpi/firefox-146.0a1.scn.langpack.xpi",
+    "sha512": "b46b5a0ebeb731aaa6a27ca5d4a67d83b9910eb4195c15f53c85b3386a30e6be5332469eeccd247c0941dd2a96d24eab26e2c9c514bce483e084b17e00a3ae43",
+    "dest": "langpacks"
+  }
+]

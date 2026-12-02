@@ -1,0 +1,9 @@
+{
+    "org.mozilla.FirefoxDev": [
+        "appstream-screenshots-not-mirrored-in-ostree",
+        "appstream-external-screenshot-url",
+        "finish-args-own-name-wildcard-org.mozilla.firefox_aurora",
+        "finish-args-own-name-wildcard-org.mozilla.firefox",
+        "finish-args-unnecessary-xdg-config-gtk-3.0-ro-access"
+    ]
+}

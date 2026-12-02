@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.mozilla.FirefoxDev</id>
+  <launchable type="desktop-id">org.mozilla.FirefoxDev.desktop</launchable>
+  <name>Firefox Developer Edition (Unofficial)</name>
+  <developer_name>Mozilla</developer_name>
+  <summary>Fast, Private &amp; Safe Web Browser</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MPL-2.0</project_license>
+  <description>
+    <p>NOTE: This is an unofficial repackaging of Mozilla binary packages and not supported by Mozilla</p>
+    <p>When it comes to your life online, you have a choice: accept the factory settings or put your privacy first. When you choose Firefox Developer Edition as your default browser, you’re choosing to protect your data while supporting an independent tech company. Firefox Developer Edition is also the only major browser backed by a non-profit fighting to give you more openness, transparency and control of your life online. Join hundreds of millions of people who choose to protect what's important by choosing Firefox Developer Edition - a web browser designed to be fast, easy to use, customizable and private.</p>
+  </description>
+  <keywords>
+    <keyword>mozilla</keyword>
+    <keyword>internet</keyword>
+    <keyword>web</keyword>
+  </keywords>
+  <content_rating type="oars-1.1"/>
+  <url type="homepage">https://www.mozilla.org/firefox/</url>
+  <url type="donation">https://donate.mozilla.org/</url>
+  <url type="bugtracker">https://gitlab.com/projects261/firefox-dev-flatpak/-/issues</url>
+  <url type="help">https://gitlab.com/projects261/firefox-dev-flatpak/-/issues</url>
+  <url type="translate">https://wiki.mozilla.org/L10n:Starting_a_localization</url>
+  <releases>
+    <release version="154.0" date="2026-07-24">
+      <description></description>
+    </release>
+    <release version="154.0" date="2026-07-22">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-07-15">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-07-13">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-07-10">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-07-08">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-07-06">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-07-03">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-07-01">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-06-29">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-06-26">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-06-24">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-06-22">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-06-19">
+      <description/>
+    </release>
+    <release version="153.0" date="2026-06-17">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-06-10">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-06-08">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-06-05">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-06-03">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-06-01">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-05-29">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-05-27">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-05-25">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-05-22">
+      <description/>
+    </release>
+    <release version="152.0" date="2026-05-20">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-05-13">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-05-11">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-05-08">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-05-06">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-05-04">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-05-01">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-04-29">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-04-27">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-04-24">
+      <description/>
+    </release>
+    <release version="151.0" date="2026-04-22">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-04-15">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-04-13">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-04-10">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-04-08">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-04-06">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-04-03">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-04-01">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-03-30">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-03-27">
+      <description/>
+    </release>
+    <release version="150.0" date="2026-03-25">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-03-18">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-03-16">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-03-13">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-03-11">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-03-09">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-03-06">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-03-04">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-03-02">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-02-27">
+      <description/>
+    </release>
+    <release version="149.0" date="2026-02-25">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-02-13">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-02-11">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-02-09">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-02-06">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-02-04">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-02-02">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-01-30">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-01-28">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-01-26">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-01-23">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-01-21">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-01-19">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-01-16">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-01-14">
+      <description/>
+    </release>
+    <release version="148.0" date="2026-01-12">
+      <description/>
+    </release>
+    <release version="147.0" date="2025-12-31">
+      <description/>
+    </release>
+    <release version="147.0" date="2025-12-29">
+      <description/>
+    </release>
+    <release version="147.0" date="2025-12-22">
+      <description/>
+    </release>
+    <release version="147.0" date="2025-12-19">
+      <description/>
+    </release>
+    <release version="147.0" date="2025-12-17">
+      <description/>
+    </release>
+    <release version="147.0" date="2025-12-15">
+      <description/>
+    </release>
+    <release version="147.0" date="2025-12-12">
+      <description/>
+    </release>
+    <release version="147.0" date="2025-12-10">
+      <description/>
+    </release>
+    <release version="147.0" date="2025-12-08">
+      <description/>
+    </release>
+    <release version="146.0" date="2025-11-28">
+      <description/>
+    </release>
+    <release version="146.0" date="2025-11-26">
+      <description/>
+    </release>
+    <release version="146.0" date="2025-11-24">
+      <description/>
+    </release>
+    <release version="146.0" date="2025-11-21">
+      <description/>
+    </release>
+    <release version="146.0" date="2025-11-19">
+      <description/>
+    </release>
+    <release version="146.0" date="2025-11-18">
+      <description/>
+    </release>
+    <release version="146.0" date="2025-11-14">
+      <description/>
+    </release>
+    <release version="146.0" date="2025-11-12">
+      <description/>
+    </release>
+    <release version="146.0" date="2025-11-10">
+      <description/>
+    </release>
+    <release version="145.0" date="2025-10-31">
+      <description/>
+    </release>
+  </releases>
+  <screenshots>
+    <screenshot type="default">
+      <image type="source">https://gitlab.com/projects261/firefox-dev-flatpak/-/raw/main/files/screenshot01-first-run.png</image>
+      <caption>The “Welcome to Firefox Developer Edition” page</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://gitlab.com/projects261/firefox-dev-flatpak/-/raw/main/files/screenshot02-newtab.png</image>
+      <caption>The New Tab page</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source">https://gitlab.com/projects261/firefox-dev-flatpak/-/raw/main/files/screenshot03-wikipedia.png</image>
+      <caption>A Wikipedia page</caption>
+    </screenshot>
+  </screenshots>
+</component>

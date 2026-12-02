@@ -1,0 +1,69 @@
+{
+  "name": "Dev container Firefox Dev Flatpak Sebreiro",
+
+  "build": {
+    "context": "..",
+    "dockerfile": "Dockerfile",
+    "args": {
+      "TZ": "${localEnv:TZ:UTC}",
+      "CLAUDE_CODE_VERSION": "latest",
+      "CLAUDE_CODE_SIGNING_KEY_FPR": "31DDDE24DDFAB679F42D7BD2BAA929FF1A7ECACE",
+      "GIT_DELTA_VERSION": "0.20.1",
+      "GIT_DELTA_SHA256_AMD64": "0683067a4cbbcc19b9fd2841253131d1b37ccfa724725098d811d4d0d9fcc25b",
+      "GIT_DELTA_SHA256_ARM64": "6e08b734d611037eb9eb5db883cab7ac0a089216a9efdc1d2caac44319029c28",
+      "ZSH_IN_DOCKER_VERSION": "1.2.1",
+      "ZSH_IN_DOCKER_SHA256": "0cf15b6f9c63a8103eb33bad87dc4b43fed0e0ad5884dff90f943ee1e868796e",
+      "UV_VERSION": "0.13.8",
+      "NODE_VERSION": "26.13.1"
+    }
+  },
+  "shutdownAction": "stopContainer",
+  "runArgs": [
+    "--name", "DevContainer_Firefox_Dev_Flatpak_Sebreiro"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "charliermarsh.ruff",
+        "ms-python.mypy-type-checker",
+        "redhat.vscode-yaml",
+        "myriad-dreamin.tinymist@0.15.12",
+        "eamodio.gitlens",
+        "editorconfig.editorconfig",
+        "anthropic.claude-code"
+      ],
+      "settings": {
+        "[python]": {
+          "editor.defaultFormatter": "charliermarsh.ruff",
+          "editor.formatOnSave": true
+        },        
+        "mypy-type-checker.importStrategy": "fromEnvironment",
+        "mypy-type-checker.args": ["--config-file=tool/pyproject.toml"],
+        "terminal.integrated.defaultProfile.linux": "zsh",
+        "terminal.integrated.profiles.linux": {
+          "bash": {
+            "path": "bash",
+            "icon": "terminal-bash"
+          },
+          "zsh": {
+            "path": "zsh"
+          }
+        }
+      }
+    }
+  },
+  "remoteUser": "vscode",
+  "mounts": [
+    "source=claude-code-bashhistory-${devcontainerId},target=/commandhistory,type=volume",
+    "source=claude-code-config-${devcontainerId},target=/home/vscode/.claude,type=volume"
+  ],
+  "containerEnv": {
+    "NODE_OPTIONS": "--max-old-space-size=4096",
+    "CLAUDE_CONFIG_DIR": "/home/vscode/.claude",
+    "POWERLEVEL9K_DISABLE_GITSTATUS": "true"    
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=${localWorkspaceFolder},type=bind,consistency=delegated",
+  "workspaceFolder": "${localWorkspaceFolder}",  
+  "postStartCommand": "[ \"$(stat -c %u /commandhistory)\" = \"$(id -u)\" ] || sudo chown -R \"$(id -u):$(id -g)\" /commandhistory"
+}
