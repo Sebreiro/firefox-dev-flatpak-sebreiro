@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firefox Developer Edition flatpak (unofficial)</title>
+<style>
+  body { font-family: sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  pre { background: #f3f3f3; padding: 0.75rem; overflow-x: auto; }
+  code { font-family: monospace; }
+</style>
+</head>
+<body>
+<h1>Firefox Developer Edition flatpak (unofficial)</h1>
+
+<p>This site is a signed flatpak repository with unofficial builds of Firefox Developer Edition
+(x86_64 only). It needs the <a href="https://flathub.org/setup">Flathub</a> repository for the
+runtime.</p>
+
+<h2>Install</h2>
+<pre><code>flatpak install --user https://sebreiro.github.io/firefox-dev-flatpak-sebreiro/firefox-dev.flatpakref</code></pre>
+<p>Or add the repository first, then install from it:</p>
+<pre><code>flatpak remote-add --user --if-not-exists firefoxdev-origin https://sebreiro.github.io/firefox-dev-flatpak-sebreiro/firefox-dev.flatpakrepo
+flatpak install --user firefoxdev-origin org.mozilla.FirefoxDev</code></pre>
+<p>Drop <code>--user</code> for a system-wide install.</p>
+
+<h2>Move an existing install to this repository</h2>
+<pre><code>curl -sL https://sebreiro.github.io/firefox-dev-flatpak-sebreiro/firefox-dev.flatpakref \
+  | sed -n 's/^GPGKey=//p' | base64 -d &gt; firefoxdev.gpg
+flatpak remote-modify --url=https://sebreiro.github.io/firefox-dev-flatpak-sebreiro/ --gpg-import=firefoxdev.gpg firefoxdev-origin
+flatpak update org.mozilla.FirefoxDev</code></pre>
+<p>Add <code>--user</code> to the last two commands for a user install.</p>
+
+<h2>Signing key</h2>
+<ul>
+  <li>Key ID: <code>F5DD9299160E383F</code></li>
+  <li>Fingerprint: <code>9FB9E096300D39125C10A43AF5DD9299160E383F</code></li>
+</ul>
+
+<h2>Files</h2>
+<ul>
+  <li><a href="firefox-dev.flatpakref">firefox-dev.flatpakref</a></li>
+  <li><a href="firefox-dev.flatpakrepo">firefox-dev.flatpakrepo</a></li>
+  <li>Source and issues: <a href="https://github.com/Sebreiro/firefox-dev-flatpak-sebreiro">github.com/Sebreiro/firefox-dev-flatpak-sebreiro</a></li>
+</ul>
+</body>
+</html>

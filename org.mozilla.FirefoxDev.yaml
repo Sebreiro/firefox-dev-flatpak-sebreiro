@@ -129,15 +129,7 @@ modules:
         x-checker-data:
           type: rotating-url
           url: https://download.mozilla.org/?product=firefox-devedition-latest-ssl&os=linux64&lang=en-US
-          pattern: https://download-installer.cdn.mozilla.net/pub/devedition/releases/([0-9.]+)b([0-9.]+)/linux-x86_64/en-US/firefox-([0-9.]+)b([0-9.]+).tar.xz
-      - type: archive
-        url: https://download-installer.cdn.mozilla.net/pub/devedition/releases/154.0b2/linux-aarch64/en-US/firefox-154.0b2.tar.xz
-        sha256: 3630b0a17031c5d6db4b5e6773969d138f2fc7cfcf89a74088df4dbbadc97b4a
-        only-arches: [aarch64]
-        x-checker-data:
-          type: rotating-url
-          url: https://download.mozilla.org/?product=firefox-devedition-latest-ssl&os=linux64-aarch64&lang=en-US
-          pattern: https://download-installer.cdn.mozilla.net/pub/devedition/releases/([0-9.]+)b([0-9.]+)/linux-aarch64/en-US/firefox-([0-9.]+)b([0-9.]+).tar.xz
+          pattern: https://download-installer\.cdn\.mozilla\.net/pub/devedition/releases/([0-9.]+b[0-9]+)/linux-x86_64/en-US/firefox-[0-9.]+b[0-9]+\.tar\.xz
 
   - name: languagepacks
     buildsystem: simple

@@ -13,33 +13,28 @@
       "GIT_DELTA_SHA256_ARM64": "6e08b734d611037eb9eb5db883cab7ac0a089216a9efdc1d2caac44319029c28",
       "ZSH_IN_DOCKER_VERSION": "1.2.1",
       "ZSH_IN_DOCKER_SHA256": "0cf15b6f9c63a8103eb33bad87dc4b43fed0e0ad5884dff90f943ee1e868796e",
-      "UV_VERSION": "0.13.8",
-      "NODE_VERSION": "26.13.1"
+      "NODE_VERSION": "26.13.1",
+      "ACTIONLINT_VERSION": "1.7.12",
+      "ACTIONLINT_SHA256_AMD64": "8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8",
+      "ACTIONLINT_SHA256_ARM64": "325e971b6ba9bfa504672e29be93c24981eeb1c07576d730e9f7c8805afff0c6",
+      "FEDC_COMMIT": "d1e45aa6be56edb90a021eec38f6736c9d69f80f"
     }
   },
   "shutdownAction": "stopContainer",
   "runArgs": [
-    "--name", "DevContainer_Firefox_Dev_Flatpak_Sebreiro"
+    "--name", "DevContainer_Firefox_Dev_Flatpak_Sebreiro",
+    "--privileged"
   ],
   "customizations": {
     "vscode": {
       "extensions": [
-        "ms-python.python",
-        "charliermarsh.ruff",
-        "ms-python.mypy-type-checker",
         "redhat.vscode-yaml",
-        "myriad-dreamin.tinymist@0.15.12",
+        "github.vscode-github-actions",
         "eamodio.gitlens",
         "editorconfig.editorconfig",
         "anthropic.claude-code"
       ],
       "settings": {
-        "[python]": {
-          "editor.defaultFormatter": "charliermarsh.ruff",
-          "editor.formatOnSave": true
-        },        
-        "mypy-type-checker.importStrategy": "fromEnvironment",
-        "mypy-type-checker.args": ["--config-file=tool/pyproject.toml"],
         "terminal.integrated.defaultProfile.linux": "zsh",
         "terminal.integrated.profiles.linux": {
           "bash": {
@@ -56,14 +51,16 @@
   "remoteUser": "vscode",
   "mounts": [
     "source=claude-code-bashhistory-${devcontainerId},target=/commandhistory,type=volume",
-    "source=claude-code-config-${devcontainerId},target=/home/vscode/.claude,type=volume"
+    "source=claude-code-config-${devcontainerId},target=/home/vscode/.claude,type=volume",
+    "source=flatpak-user-${devcontainerId},target=/home/vscode/.local/share/flatpak,type=volume"
   ],
   "containerEnv": {
     "NODE_OPTIONS": "--max-old-space-size=4096",
     "CLAUDE_CONFIG_DIR": "/home/vscode/.claude",
-    "POWERLEVEL9K_DISABLE_GITSTATUS": "true"    
+    "POWERLEVEL9K_DISABLE_GITSTATUS": "true"
   },
   "workspaceMount": "source=${localWorkspaceFolder},target=${localWorkspaceFolder},type=bind,consistency=delegated",
-  "workspaceFolder": "${localWorkspaceFolder}",  
-  "postStartCommand": "[ \"$(stat -c %u /commandhistory)\" = \"$(id -u)\" ] || sudo chown -R \"$(id -u):$(id -g)\" /commandhistory"
+  "workspaceFolder": "${localWorkspaceFolder}",
+  "postCreateCommand": "flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo",
+  "postStartCommand": "{ [ \"$(stat -c %u /commandhistory)\" = \"$(id -u)\" ] || sudo chown -R \"$(id -u):$(id -g)\" /commandhistory; } && { pgrep -x dbus-daemon >/dev/null || { sudo mkdir -p /run/dbus && sudo rm -f /run/dbus/pid && sudo dbus-daemon --system --fork; }; }"
 }
