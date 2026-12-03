@@ -23,16 +23,16 @@ ARG DEBIAN_FRONTEND=noninteractive
 # it installs an app (the Firefox BaseApp), so dbus-daemon and dbus-system-bus-common provide a
 # system bus, which postStartCommand starts. librsvg2-common lets appstreamcli compose read the SVG
 # icon, and librsvg2-bin provides rsvg-convert for the PNG icon. shellcheck backs actionlint's
-# checks of workflow scripts; jq
-# and xz-utils are for scripts and archives. The python3-* and gir1.2-* packages, bubblewrap and
-# squashfs-tools are the runtime dependencies of flatpak-external-data-checker, copied from its
-# dependencies.apt.txt (its own image is Debian trixie too). sqv checks Claude Code's signed
-# manifest; apt depends on it too, but the build names it. gh comes from the
-# official GitHub CLI apt repository, see https://github.com/cli/cli/blob/trunk/docs/install_linux.md
+# checks of workflow scripts; jq and xz-utils are for scripts and archives. The python3-* and
+# gir1.2-* packages, bubblewrap and squashfs-tools are the runtime dependencies of
+# flatpak-external-data-checker, copied from its dependencies.apt.txt (its own image is Debian
+# trixie too). sqv checks Claude Code's signed manifest; apt depends on it too, but the build names
+# it. gh comes from the official GitHub CLI apt repository, see
+# https://github.com/cli/cli/blob/trunk/docs/install_linux.md
 # dpkg still lists the man pages slim left out, so dpkg -S names the base packages that own them,
 # and their reinstall puts the pages back. The upgrade first brings every base package to the
-# archive's version, because apt skips, with only a note, the reinstall of a version the archive
-# no longer has. The last check stops the build if a page of those packages is still missing.
+# archive's version, because apt skips, with only a note, the reinstall of a version the archive no
+# longer has. The last check stops the build if a page of those packages is still missing.
 RUN printf 'path-include /usr/share/man/man*\n' > /etc/dpkg/dpkg.cfg.d/zz-man-pages \
   && MAN_PKGS="$(dpkg -S '/usr/share/man/man*' | grep -v '^diversion ' | cut -d: -f1 | tr ',' '\n' | tr -d ' ' | sort -u)" \
   && apt-get update \

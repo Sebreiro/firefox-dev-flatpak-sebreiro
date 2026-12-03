@@ -3,3 +3,5 @@ gpg
 build
 repo
 .flatpak
+.local-test/
+public/
