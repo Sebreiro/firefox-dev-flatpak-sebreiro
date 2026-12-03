@@ -62,5 +62,5 @@
   "workspaceMount": "source=${localWorkspaceFolder},target=${localWorkspaceFolder},type=bind,consistency=delegated",
   "workspaceFolder": "${localWorkspaceFolder}",
   "postCreateCommand": "flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo",
-  "postStartCommand": "[ \"$(stat -c %u /commandhistory)\" = \"$(id -u)\" ] || sudo chown -R \"$(id -u):$(id -g)\" /commandhistory"
+  "postStartCommand": "{ [ \"$(stat -c %u /commandhistory)\" = \"$(id -u)\" ] || sudo chown -R \"$(id -u):$(id -g)\" /commandhistory; } && { pgrep -x dbus-daemon >/dev/null || { sudo mkdir -p /run/dbus && sudo rm -f /run/dbus/pid && sudo dbus-daemon --system --fork; }; }"
 }
