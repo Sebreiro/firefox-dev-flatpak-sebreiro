@@ -28,6 +28,12 @@ if [[ -n "${GPG_KEY_ID:-}" ]]; then
   : "${GNUPGHOME:?GNUPGHOME is required when GPG_KEY_ID is set}"
   sign=(--gpg-sign="$GPG_KEY_ID" --gpg-homedir="$GNUPGHOME")
   echo "build-repo: signing with $GPG_KEY_ID"
+  # Fail fast, before a long build, if the key or the preset passphrase is not usable.
+  if ! echo probe | gpg --homedir "$GNUPGHOME" --batch --pinentry-mode error \
+      --local-user "$GPG_KEY_ID" --detach-sign > /dev/null; then
+    echo "build-repo: cannot sign with $GPG_KEY_ID (gpg-agent or passphrase missing)" >&2
+    exit 1
+  fi
 else
   echo "build-repo: building unsigned"
 fi

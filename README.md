@@ -110,6 +110,9 @@ Signing and deploying happen only for a dispatch on the default branch (`main`).
 (or any other branch) still pushes the bump commit to that branch and builds,
 but neither signs nor deploys.
 
+If a run pushed the bump but the build or deploy then failed, the next normal run finds no new
+version and stops. Use "Re-run failed jobs" on that run, or start a new run with "force" ticked.
+
 Prerequisites:
 
 - Repository secrets `GPG_PRIVATE_KEY` (ASCII-armored secret key) and `GPG_PASSPHRASE`.
