@@ -27,7 +27,13 @@ None yet.
 - Owner: Pages source = GitHub Actions, main as default branch, merge Dev -> main, first dispatch run, repoint existing install (see 261202-w52-SUMMARY.md "Remaining manual steps").
 - Langpacks in generated-sources.json are stale (nightly 146.0a1); out of scope for 261202-w52.
 
+### Quick Tasks Completed
+
+| # | Description | Date | Commit | Status | Directory |
+|---|-------------|------|--------|--------|-----------|
+| 261202-w52 | Publish Firefox Dev flatpak repo on GitHub Pages with manual update and build workflow | 2026-12-03 | eb3fe2e..HEAD | Verified (human_needed: real GitHub runs) | [261202-w52-publish-firefox-dev-flatpak-repo-on-gith](./quick/261202-w52-publish-firefox-dev-flatpak-repo-on-gith/) |
+
 ## Session Continuity
 
 Last session: 2026-12-03
-Stopped at: Completed quick task 261202-w52 (commits eb3fe2e, fa8277d, eac2e62); nothing pushed
+Stopped at: Quick task 261202-w52 verified locally; Dev pushed and PR Dev -> main opened
