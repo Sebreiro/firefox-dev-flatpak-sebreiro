@@ -9,8 +9,8 @@ See: .planning/PROJECT.md (updated 2026-12-02)
 
 ## Current Position
 
-Status: In progress
-Last activity: 2026-12-02 — Planning scaffold created; devcontainer updated for local flatpak builds
+Status: Quick task 261202-w52 complete locally; waiting for owner GitHub setup and first run
+Last activity: 2026-12-03 — GitHub Actions publish workflow, shared scripts and local end-to-end test (LOCAL TEST PASSED)
 
 ## Accumulated Context
 
@@ -24,9 +24,10 @@ None yet.
 
 ### Blockers/Concerns
 
-- Owner must create the GPG signing key and GitHub secrets before the workflow can sign.
+- Owner: Pages source = GitHub Actions, main as default branch, merge Dev -> main, first dispatch run, repoint existing install (see 261202-w52-SUMMARY.md "Remaining manual steps").
+- Langpacks in generated-sources.json are stale (nightly 146.0a1); out of scope for 261202-w52.
 
 ## Session Continuity
 
-Last session: 2026-12-02
-Stopped at: Waiting for the owner's GPG key and GitHub settings
+Last session: 2026-12-03
+Stopped at: Completed quick task 261202-w52 (commits eb3fe2e, fa8277d, eac2e62); nothing pushed
