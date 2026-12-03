@@ -1,0 +1,138 @@
+# Publish flatpak repo
+#
+# workflow_dispatch (manual): check for a new Firefox Developer Edition, commit and push the bump to
+# the branch the run started from, then build, sign and deploy the ostree repo to GitHub Pages.
+# When nothing is new the run stops after the check, unless "force" is ticked. Signing, staging and
+# deploying happen only for a dispatch on the default branch; on other branches the build is unsigned.
+#
+# pull_request to main: checker lint and an unsigned build only (no bump, no secrets, no deploy).
+name: Publish flatpak repo
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Force rebuild and deploy even when there is no new version
+        type: boolean
+        default: false
+  pull_request:
+    branches:
+      - main
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('pr-{0}', github.ref) || 'publish' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  MANIFEST: org.mozilla.FirefoxDev.yaml
+  PAGES_URL: https://sebreiro.github.io/firefox-dev-flatpak-sebreiro/
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    container:
+      image: ghcr.io/flathub-infra/flatpak-external-data-checker:latest@sha256:f35b04ef9e254992cbd449a256b32c6e0e5ff997230b87c27be5b83502d9f880
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.bump.outputs.changed }}
+      sha: ${{ steps.bump.outputs.sha }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Lint checker metadata
+        run: /app/flatpak-external-data-checker --lint "$MANIFEST"
+
+      - name: Check for a new version and push the bump
+        id: bump
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          before=$(git rev-parse HEAD)
+          /app/flatpak-external-data-checker --update --commit-to-current-branch "$MANIFEST"
+          after=$(git rev-parse HEAD)
+          if [ "$before" != "$after" ]; then
+            git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "New version: $(git log -1 --format=%s) ($after pushed to ${GITHUB_REF_NAME})" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new version (HEAD $after)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          echo "sha=$after" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: check
+    if: github.event_name == 'pull_request' || needs.check.outputs.changed == 'true' || inputs.force
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:freedesktop-25.08@sha256:8847f8c477db83c5015a7e9215adcd130e269c2b8964683ffe1becd928ccff9f
+      options: --privileged
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.check.outputs.sha || github.sha }}
+          persist-credentials: false
+
+      - name: Import signing key
+        if: github.event_name == 'workflow_dispatch' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+        env:
+          GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
+          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+          GNUPGHOME: ${{ runner.temp }}/gnupg
+        run: |
+          out=$(scripts/import-gpg-key.sh)
+          fpr=$(sed -n 's/^GPG_FPR=//p' <<<"$out")
+          echo "$out"
+          scripts/check-ref-key.sh firefox-dev.flatpakref "$fpr"
+          scripts/check-ref-key.sh firefox-dev.flatpakrepo "$fpr"
+
+      - name: Build and update repo
+        run: scripts/build-repo.sh "$MANIFEST" build repo
+
+      - name: Lint repo
+        continue-on-error: true
+        run: flatpak-builder-lint --exceptions --user-exceptions linter.json repo repo
+
+      - name: Stage site
+        if: github.event_name == 'workflow_dispatch' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+        run: scripts/stage-site.sh repo public
+
+      - name: Upload Pages artifact
+        if: github.event_name == 'workflow_dispatch' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
