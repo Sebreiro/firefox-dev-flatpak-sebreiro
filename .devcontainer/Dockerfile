@@ -21,7 +21,9 @@ ARG DEBIAN_FRONTEND=noninteractive
 # binary needs libatomic.so.1, which slim lacks. flatpak, flatpak-builder, ostree and appstream
 # build and inspect the flatpak repo. flatpak checks parental controls over the system D-Bus before
 # it installs an app (the Firefox BaseApp), so dbus-daemon and dbus-system-bus-common provide a
-# system bus, which postStartCommand starts. shellcheck backs actionlint's checks of workflow scripts; jq
+# system bus, which postStartCommand starts. librsvg2-common lets appstreamcli compose read the SVG
+# icon, and librsvg2-bin provides rsvg-convert for the PNG icon. shellcheck backs actionlint's
+# checks of workflow scripts; jq
 # and xz-utils are for scripts and archives. The python3-* and gir1.2-* packages, bubblewrap and
 # squashfs-tools are the runtime dependencies of flatpak-external-data-checker, copied from its
 # dependencies.apt.txt (its own image is Debian trixie too). sqv checks Claude Code's signed
@@ -45,7 +47,8 @@ RUN printf 'path-include /usr/share/man/man*\n' > /etc/dpkg/dpkg.cfg.d/zz-man-pa
   && apt-get install -y --no-install-recommends \
        wget git openssh-client less procps sudo fzf zsh man-db unzip gnupg nano gh libatomic1 \
        sqv \
-       flatpak flatpak-builder ostree appstream dbus-daemon dbus-system-bus-common shellcheck jq xz-utils \
+       flatpak flatpak-builder ostree appstream librsvg2-common librsvg2-bin dbus-daemon dbus-system-bus-common \
+       shellcheck jq xz-utils \
        bubblewrap squashfs-tools \
        gir1.2-flatpak-1.0 gir1.2-glib-2.0 gir1.2-json-1.0 \
        python3 python3-aiodns python3-aiohttp python3-apt python3-brotli python3-cairo \
