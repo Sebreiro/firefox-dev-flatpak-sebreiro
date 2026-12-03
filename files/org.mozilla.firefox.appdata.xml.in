@@ -23,8 +23,11 @@
   <url type="help">https://github.com/Sebreiro/firefox-dev-flatpak-sebreiro/issues</url>
   <url type="translate">https://wiki.mozilla.org/L10n:Starting_a_localization</url>
   <releases>
-    <release version="154.0" date="2026-07-24">
+    <release version="162.0b5" date="2026-12-02">
       <description></description>
+    </release>
+    <release version="154.0" date="2026-07-24">
+      <description/>
     </release>
     <release version="154.0" date="2026-07-22">
       <description/>

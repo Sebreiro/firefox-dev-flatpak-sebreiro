@@ -123,8 +123,8 @@ modules:
       - rm -f ${FLATPAK_DEST}/lib/firefox/update-settings.ini
     sources:
       - type: archive
-        url: https://download-installer.cdn.mozilla.net/pub/devedition/releases/154.0b2/linux-x86_64/en-US/firefox-154.0b2.tar.xz
-        sha256: 4008a397efae1ec0a057f84239ea58bbe6fcfa3c5cf7ca4c983afbdda3fa50a2
+        url: https://download-installer.cdn.mozilla.net/pub/devedition/releases/162.0b5/linux-x86_64/en-US/firefox-162.0b5.tar.xz
+        sha256: 81f43717d3b9f66af5036de63c131193ac3250d91b0167faf7ef74e9f4e6a5e3
         only-arches: [x86_64]
         x-checker-data:
           type: rotating-url
